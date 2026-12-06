@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Skylitter — Orbital debris, explained</title>
+  <meta name="description" content="Skylitter is an interactive 3D explainer about space pollution: how orbital debris built up, why it matters, and what can be done — with figures from ESA and NASA." />
+  <meta name="theme-color" content="#000000" />
+  <style>
+    html,body{background:#000;color:#E5E5E5;margin:0;min-height:100%;
+      -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;}
+    #app{min-height:100vh;background:#000;}
+    /* Boot skeleton: grid + frame paint with the HTML, before the JS bundle arrives.
+       main.js replaces #app's contents, so it disappears as the real HUD mounts. */
+    .boot{position:fixed;inset:0;pointer-events:none;
+      background-image:linear-gradient(to right,rgba(40,40,40,.9) 1px,transparent 1px),linear-gradient(to bottom,rgba(40,40,40,.9) 1px,transparent 1px),linear-gradient(to right,rgba(40,40,40,.35) 1px,transparent 1px),linear-gradient(to bottom,rgba(40,40,40,.35) 1px,transparent 1px);
+      background-size:62px 62px,62px 62px,15.5px 15.5px,15.5px 15.5px;background-position:24px 60px;}
+    .boot i{position:absolute;top:60px;bottom:52px;left:24px;right:24px;border:1px solid #5F5F5F;box-shadow:0 0 0 100vmax #000;}
+    @media (max-width:800px),(max-width:1024px) and (orientation:portrait){.boot i{top:54px;bottom:46px;left:10px;right:10px;}}
+  </style>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Skylitter" />
+  <meta property="og:title" content="Skylitter — Orbital debris, explained" />
+  <meta property="og:description" content="Scroll through 60+ years of orbital debris in 3D: Sputnik to 47,000+ tracked objects, the Kessler syndrome, and the solutions. Data: ESA and NASA." />
+  <meta property="og:url" content="%VITE_SITE_URL%/" />
+  <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Skylitter — Orbital debris, explained" />
+  <meta name="twitter:description" content="An interactive 3D explainer on space pollution, with figures from ESA and NASA." />
+  <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.png" />
+</head>
+<body>
+  <div id="app"><div class="boot" aria-hidden="true"><i></i></div></div>
+  <noscript>This experience needs JavaScript and WebGL.</noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
